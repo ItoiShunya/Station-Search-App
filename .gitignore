@@ -1,2 +1,5 @@
-# .gitignore
-
+venv/
+__pycache__/
+config.js
+.env
+.DS_Store
